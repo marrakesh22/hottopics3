@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hot Topics</title>
+
+  <!-- Google Fonts: Playfair Display (serif) + Nunito (sans-serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Nunito:wght@300;400;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="font-awesome/css/all.min.css" />
+  <!-- Font Awesome CDN fallback -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header">
+    <div class="header-inner">
+
+      <!-- Logo -->
+      <div class="logo">
+        <span class="logo-hot">Hot</span><span class="logo-topics">Topics</span>
+      </div>
+
+      <!-- Navbar -->
+      <nav class="navbar">
+        <a href="partials/home.html" class="nav-link active" id="link-home">
+          <i class="fas fa-home"></i> Home
+        </a>
+        <a href="partials/portfolio.html" class="nav-link" id="link-portfolio">
+          <i class="fas fa-briefcase"></i> Portfolio
+        </a>
+      </nav>
+
+    </div>
+
+    <!-- Masthead -->
+    <div class="masthead">
+      <div class="masthead-inner">
+        <p class="masthead-eyebrow">Perspectives That Matter</p>
+        <h1 class="masthead-title">Explore the Ideas<br/>Shaping Our World</h1>
+        <p class="masthead-tagline">Money. Food. The Future. Three topics — infinite debates.</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <main id="main-content" class="main-content">
+    <!-- Partials load here via AJAX -->
+    <div id="loading-indicator" class="loading">
+      <i class="fas fa-spinner fa-spin"></i> Loading...
+    </div>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+
+      <!-- Company Info -->
+      <div class="footer-company">
+        <h3 class="footer-logo">Hot<span>Topics</span></h3>
+        <address>
+          <p><i class="fas fa-map-marker-alt"></i> 123 Main Street, Toronto, ON M1A 1A1</p>
+          <p><i class="fas fa-phone"></i> +1 (416) 555-0192</p>
+          <p><i class="fas fa-envelope"></i> hello@hottopics.ca</p>
+        </address>
+      </div>
+
+      <!-- Social Media Links -->
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Facebook">
+            <i class="fab fa-facebook-f"></i> Facebook
+          </a>
+          <a href="#" class="social-link" aria-label="Twitter/X">
+            <i class="fab fa-x-twitter"></i> Twitter
+          </a>
+          <a href="#" class="social-link" aria-label="Instagram">
+            <i class="fab fa-instagram"></i> Instagram
+          </a>
+          <a href="#" class="social-link" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i> LinkedIn
+          </a>
+        </div>
+      </div>
+
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 HotTopics Inc. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
